@@ -1,0 +1,8 @@
+target/
+uploads/
+.idea/
+*.iml
+.vscode/
+*.log
+.DS_Store
+Examen de Evaluación - Backend V 1.0.pdf
